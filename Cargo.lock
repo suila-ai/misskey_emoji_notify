@@ -1143,7 +1143,7 @@ checksum = "cf8baf1c55e62ffcace7a9f06f4bd9cd3f0c4beb022d3b367256b91b87513d98"
 [[package]]
 name = "miapi"
 version = "0.1.0"
-source = "git+https://github.com/suila-ai/miapi#13855ad1820aac7e15b4dadebc4944e5d9991bb8"
+source = "git+https://github.com/suila-ai/miapi#924a64c2557edd6450c785f80b19bff378503a72"
 dependencies = [
  "bytes",
  "chrono",
